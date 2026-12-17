@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ein": { "type": "string" },
+      "organizationName": { "type": "string" },
+      "subsectionCode": { "type": "string" },
+      "nteeCode": { "type": "string" },
+      "city": { "type": "string" },
+      "state": { "type": "string" },
+      "location": { "type": "string" },
+      "relevanceScore": { "type": "number" },
+      "propublicaUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "US Nonprofits (IRS 990) Overview",
+      "transformation": {
+        "fields": ["ein", "organizationName", "subsectionCode", "nteeCode", "city", "state", "location", "relevanceScore", "propublicaUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "ein": { "label": "EIN", "format": "text" },
+          "organizationName": { "label": "Organization Name", "format": "text" },
+          "subsectionCode": { "label": "IRS Subsection", "format": "text" },
+          "nteeCode": { "label": "NTEE Code", "format": "text" },
+          "city": { "label": "City", "format": "text" },
+          "state": { "label": "State", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "relevanceScore": { "label": "Match Score", "format": "number" },
+          "propublicaUrl": { "label": "IRS 990 Profile", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "US Nonprofits & Foundations (IRS 990) Input",
+  "description": "Search US tax-exempt nonprofits, charities, and foundations via the ProPublica Nonprofit Explorer API v2.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Organization / Keyword Search",
+      "type": "string",
+      "description": "Search keyword matching nonprofit name or city (e.g., 'foundation', 'hospital', 'university', 'climate'). Defaults to 'foundation' if left empty.",
+      "editor": "textfield",
+      "default": "foundation",
+      "prefill": "foundation"
+    },
+    "state": {
+      "title": "US State Code (2 Letters, Optional)",
+      "type": "string",
+      "description": "Optional 2-letter US state abbreviation (e.g., CA, NY, TX, FL, DC).",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "subsectionCode": {
+      "title": "IRS 501(c) Subsection (Optional)",
+      "type": "string",
+      "description": "Optional IRS tax-exempt subsection filter.",
+      "editor": "select",
+      "default": "ALL",
+      "enum": ["ALL", "3", "4", "6"],
+      "enumTitles": ["All Subsections", "501(c)(3) Charities & Foundations", "501(c)(4) Social Welfare", "501(c)(6) Business Leagues / Chambers"]
+    },
+    "nteeCategory": {
+      "title": "NTEE Sector Category (Optional)",
+      "type": "string",
+      "description": "Optional National Taxonomy of Exempt Entities (NTEE) major sector.",
+      "editor": "select",
+      "default": "ALL",
+      "enum": ["ALL", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+      "enumTitles": [
+        "All NTEE Sectors",
+        "1 - Arts, Culture & Humanities",
+        "2 - Education",
+        "3 - Environment & Animals",
+        "4 - Health",
+        "5 - Human Services",
+        "6 - International & Foreign Affairs",
+        "7 - Public & Societal Benefit",
+        "8 - Religion Related",
+        "9 - Mutual / Membership Benefit",
+        "10 - Unknown / Unclassified"
+      ]
+    },
+    "maxItems": {
+      "title": "Max Nonprofits to Extract",
+      "type": "integer",
+      "description": "Maximum number of nonprofit records to return (default 50, max 2500).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 2500
+    }
+  },
+  "required": []
+}

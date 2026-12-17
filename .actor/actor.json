@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "propublica-nonprofits-irs990-mcp",
+  "title": "US Nonprofits & Foundations IRS Form 990 Intelligence",
+  "description": "Extract verified US tax-exempt nonprofits, charities, hospitals, and private foundations from the ProPublica Nonprofit Explorer (IRS Form 990) API v2 — EIN, organization name, 501(c) subsection, NTEE classification, city, state, and direct IRS 990 profile URL. Fast, keyless, zero-proxy, and MCP-ready.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}

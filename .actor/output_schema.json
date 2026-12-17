@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Nonprofits & Foundations (IRS 990) Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "US Nonprofit Records",
+      "description": "Dataset items containing verified US tax-exempt organizations, EINs, 501(c) subsections, NTEE codes, and IRS 990 links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
